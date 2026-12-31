@@ -1,0 +1,14 @@
+streamlit
+langchain
+langgraph
+langchain-anthropic
+langchain-mcp-adapters
+mcp
+langfuse
+pandas
+scipy
+sqlalchemy
+psycopg[binary]
+pydantic
+python-dotenv
+ucimlrepo
